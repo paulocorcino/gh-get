@@ -18,7 +18,18 @@ gh-get https://github.com/owner/repo/tree/main/path/to/folder
 
 ## Install
 
-Download the binary from [Releases](https://github.com/paulocorcino/gh-get/releases),
+```sh
+# Linux/macOS
+curl -fsSL https://raw.githubusercontent.com/paulocorcino/gh-get/main/scripts/install.sh | sh
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/paulocorcino/gh-get/main/scripts/install.ps1 | iex
+```
+
+Both scripts download the latest release, check it against `checksums.txt` and
+run `--install`. To do it by hand, download the binary from [Releases](https://github.com/paulocorcino/gh-get/releases),
 then run:
 
 ```sh
